@@ -10,5 +10,5 @@ while len(guest_list)<12 :
             guest_list.insert(0,name)
         else :
             guest_list.append(name)
-print ("that's it",guest_list)
+print ("that's  it",guest_list)
 
